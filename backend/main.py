@@ -12,7 +12,7 @@ load_dotenv()
 
 DATABASE_URL = os.getenv(
     "DATABASE_URL",
-    "postgresql+psycopg://postgres:postgres@localhost:5432/todo_app",
+    "postgresql+psycopg://postgres:postgres@postgres:5432/todo_app",
 )
 
 engine = create_engine(DATABASE_URL)
